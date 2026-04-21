@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "type": "common",
+        "latitude": 53.63831683368753,
+        "longitude": -113.65772503563932
+    },
+    {
+        "id": 2,
+        "type": "common",
+        "latitude": 53.63704199673111,
+        "longitude": -113.6570742518667
+    },
+    {
+        "id": 3,
+        "type": "common",
+        "latitude": 53.63655534117015,
+        "longitude": -113.65380744390262
+    },
+    {
+        "id": 4,
+        "type": "rare",
+        "latitude": 53.63706483788672,
+        "longitude": -113.65280862773987
+    },
+    {
+        "id": 5,
+        "type": "rare",
+        "latitude": 53.63730301882147,
+        "longitude": -113.65899452995531
+    },
+    {
+        "id": 6,
+        "type": "common",
+        "latitude": 53.63842847017737,
+        "longitude": -113.6549479469
+    },
+    {
+        "id": 7,
+        "type": "common",
+        "latitude": 53.63931802724804,
+        "longitude": -113.65451600825926
+    },
+    {
+        "id": 8,
+        "type": "rare",
+        "latitude": 53.6402614763693,
+        "longitude": -113.6596424379164
+    }
+]

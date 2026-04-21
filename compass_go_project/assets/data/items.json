@@ -1,0 +1,191 @@
+{
+    "rarityConfig": {
+        "common": {
+            "printTime": 1,
+            "researchCost": 100,
+            "blueprintChance": 0.1,
+            "resourceCount": 1
+        },
+        "rare": {
+            "printTime": 5,
+            "researchCost": 250,
+            "blueprintChance": 0.5,
+            "resourceCount": 2
+        },
+        "epic": {
+            "printTime": 20,
+            "researchCost": 1000,
+            "blueprintChance": 1,
+            "resourceCount": 3
+        },
+        "legendary": {
+            "printTime": 60,
+            "researchCost": 10000,
+            "blueprintChance": 1,
+            "resourceCount": 4
+        }
+    },
+    "items": [
+        {
+            "id": "research",
+            "name": "Research",
+            "type": "resource",
+            "icon": "research",
+            "description": "The fabric of all Icons.",
+            "rarity": "common"
+        },
+        {
+            "id": "line",
+            "name": "Line",
+            "type": "resource",
+            "icon": "line",
+            "description": "A single line.",
+            "rarity": "common"
+        },
+        {
+            "id": "triangle",
+            "name": "Triangle",
+            "type": "resource",
+            "icon": "triangle",
+            "description": "A basic 3 sided shape.",
+            "rarity": "common"
+        },
+        {
+            "id": "square",
+            "name": "Square",
+            "type": "resource",
+            "icon": "square",
+            "description": "A basic 4 sided shape.",
+            "rarity": "common"
+        },
+        {
+            "id": "circle",
+            "name": "Circle",
+            "type": "resource",
+            "icon": "circle",
+            "description": "A basic 0 sided shape.",
+            "rarity": "common"
+        },
+        {
+            "id": "download_icon",
+            "name": "Download",
+            "type": "icon",
+            "icon": "download",
+            "description": "It all starts from a download.",
+            "rarity": "common"
+        },
+        {
+            "id": "download_blueprint",
+            "name": "Download Blueprint",
+            "type": "blueprint",
+            "icon": "download",
+            "description": "Blueprint for Download Icon.",
+            "rarity": "common"
+        },
+        {
+            "id": "linear_scale_icon",
+            "name": "Linear Scale",
+            "type": "icon",
+            "icon": "linearscale",
+            "description": "Don't get any funny ideas.",
+            "rarity": "common"
+        },
+        {
+            "id": "linear_scale_blueprint",
+            "name": "Linear Scale Blueprint",
+            "type": "blueprint",
+            "icon": "linearscale",
+            "description": "Blueprint for Linear Scale Icon.",
+            "rarity": "common"
+        },
+        {
+            "id": "panorama_icon",
+            "name": "Panorama",
+            "type": "icon",
+            "icon": "panorama",
+            "description": "Looks beautiful dosen't it?",
+            "rarity": "common"
+        },
+        {
+            "id": "panorama_blueprint",
+            "name": "Panorama Blueprint",
+            "type": "blueprint",
+            "icon": "panorama",
+            "description": "Blueprint for Panorama Icon.",
+            "rarity": "common"
+        },
+        {
+            "id": "acunit_icon",
+            "name": "AC Unit",
+            "type": "icon",
+            "icon": "acunit",
+            "description": "Keepin' it cool tonight.",
+            "rarity": "rare"
+        },
+        {
+            "id": "acunit_blueprint",
+            "name": "AC Unit Blueprint",
+            "type": "blueprint",
+            "icon": "acunit",
+            "description": "Blueprint for AC Unit Icon.",
+            "rarity": "rare"
+        },
+        {
+            "id": "lensblur_icon",
+            "name": "Lens Blur",
+            "type": "icon",
+            "icon": "lensblur",
+            "description": "I'm seeing circles.",
+            "rarity": "rare"
+        },
+        {
+            "id": "lensblur_blueprint",
+            "name": "Lens Blur Blueprint",
+            "type": "blueprint",
+            "icon": "lensblur",
+            "description": "Blueprint for Lens Blur Icon.",
+            "rarity": "rare"
+        }
+    ],
+    "recipes": [
+        {
+            "output": "download_icon",
+            "blueprint": "download_blueprint",
+            "materials": {
+                "line": 1,
+                "triangle": 1,
+                "square": 1
+            }
+        },
+        {
+            "output": "linear_scale_icon",
+            "blueprint": "linear_scale_blueprint",
+            "materials": {
+                "circle": 3,
+                "line": 2
+            }
+        },
+        {
+            "output": "panorama_icon",
+            "blueprint": "panorama_blueprint",
+            "materials": {
+                "triangle": 2,
+                "square": 1
+            }
+        },
+        {
+            "output": "acunit_icon",
+            "blueprint": "acunit_blueprint",
+            "materials": {
+                "line": 10
+            }
+        },
+        {
+            "output": "lensblur_icon",
+            "blueprint": "lensblur_blueprint",
+            "materials": {
+                "circle": 24
+            }
+        }
+    ]
+}
